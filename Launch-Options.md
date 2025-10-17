@@ -2,8 +2,8 @@
 
 I have used this a long time ago but I don't even know if it still works. Nowadays I use mangohud instead.
 
-- DXVK_HUD=1 %command%
-- DXVK_HUD=full %command%
+- `DXVK_HUD=1 %command%`
+- `DXVK_HUD=full %command%`
 
 Aditional info from https://github.com/NVIDIAGameWorks/dxvk-remix/blob/main/dxvk_supplemental_readme.md:
 
@@ -28,8 +28,8 @@ The `DXVK_FRAME_RATE` environment variable can be used to limit the frame rate. 
 
 ## Hollow Knight: Silksong
 
-- STEAM_COMPAT_RUNTIME_SDL2=1 MANGOHUD_CONFIG=vsync=2,fps_limit=240 mangohud gamemoderun %command% --force-vulkan
+- `STEAM_COMPAT_RUNTIME_SDL2=1 MANGOHUD_CONFIG=vsync=2,fps_limit=240 mangohud gamemoderun %command% --force-vulkan`
 
 ## Shapez 2
 
-- SDL_VIDEODRIVER=wayland gamescope -w 1920 -h 1080 -r 60 --mangoapp -f -- gamemoderun %command%
+- `SDL_VIDEODRIVER=wayland gamescope -w 1920 -h 1080 -r 60 --mangoapp -f -- gamemoderun %command%`
