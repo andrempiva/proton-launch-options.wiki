@@ -29,3 +29,7 @@ The `DXVK_FRAME_RATE` environment variable can be used to limit the frame rate. 
 ## Hollow Knight: Silksong
 
 - STEAM_COMPAT_RUNTIME_SDL2=1 MANGOHUD_CONFIG=vsync=2,fps_limit=240 mangohud gamemoderun %command% --force-vulkan
+
+## Shapez 2
+
+- SDL_VIDEODRIVER=wayland gamescope -w 1920 -h 1080 -r 60 --mangoapp -f -- gamemoderun %command%
