@@ -33,3 +33,7 @@ The `DXVK_FRAME_RATE` environment variable can be used to limit the frame rate. 
 ## Shapez 2
 
 - `SDL_VIDEODRIVER=wayland gamescope -w 1920 -h 1080 -r 60 --mangoapp -f -- gamemoderun %command%`
+
+## Misc
+
+- `VKD3D_FEATURE_LEVEL=12_1 PULSE_LATENCY_MSEC=60 DXVK_ASYNC=1 WINE_FULLSCREEN_FSR=1 ENABLE_VKBASALT=1 gamemoderun %command%`
