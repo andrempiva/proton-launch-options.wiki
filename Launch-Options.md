@@ -1,5 +1,3 @@
-# Launch Options
-
 ## Gamemode
 
 > allows games to request a set of optimisations be temporarily applied to the host OS and/or a game process
